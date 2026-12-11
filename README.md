@@ -35,7 +35,7 @@ Arduino Uno · Module HC-05 · Driver L298N · 2 moteurs DC + roues · Roue foll
 
 HC-05 : TX → RX Arduino, RX → TX Arduino (avec pont diviseur de tension), VCC → 5 V, GND → GND.
 
-## 💻 Code
+## Code
 
 Programmé avec l'IDE Arduino (C/C++) : une fonction par mouvement (`moveForward`, `moveBackward`, `turnLeft`, `turnRight`, `stopMotors`) et une boucle `loop()` qui lit les commandes Bluetooth.
 
