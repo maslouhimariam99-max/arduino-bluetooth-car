@@ -1,5 +1,3 @@
-# arduino-bluetooth-car
-Voiture mobile contrôlée à distance via Bluetooth et Arduino 
 # Robot mobile contrôlé par Bluetooth (Arduino Uno)
 
 Robot à deux roues motorisées, piloté depuis un smartphone grâce à un module Bluetooth HC-05 et une carte Arduino Uno.
